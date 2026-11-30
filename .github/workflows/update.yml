@@ -38,7 +38,7 @@ jobs:
       - name: Update GitHub Actions
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: codependence --update --target github-actions
+        run: codependence --config .codependencerc --update --target github-actions
 
       - name: Validate workflows
         run: |
